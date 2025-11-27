@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Remera Argentina",
+    "price": 3500,
+    "category": "ropa",
+    "stock": 20,
+    "description": "Remera oficial con estampa.",
+    "image": "https://picsum.photos/seed/remera/400/300"
+  },
+  {
+    "title": "Zapatillas Running",
+    "price": 12000,
+    "category": "calzado",
+    "stock": 10,
+    "description": "Zapatillas c\u00f3modas para correr.",
+    "image": "https://picsum.photos/seed/zapas/400/300"
+  },
+  {
+    "title": "Mochila Trek",
+    "price": 8000,
+    "category": "accesorios",
+    "stock": 8,
+    "description": "Mochila resistente 35L.",
+    "image": "https://picsum.photos/seed/mochila/400/300"
+  },
+  {
+    "title": "Auriculares Bluetooth",
+    "price": 9500,
+    "category": "electronica",
+    "stock": 12,
+    "description": "Sonido inmersivo, noise cancelling.",
+    "image": "https://picsum.photos/seed/auriculares/400/300"
+  },
+  {
+    "title": "Gorra Snapback",
+    "price": 2200,
+    "category": "accesorios",
+    "stock": 25,
+    "description": "Gorra con logo bordado.",
+    "image": "https://picsum.photos/seed/gorra/400/300"
+  },
+  {
+    "title": "Campera Invierno",
+    "price": 19500,
+    "category": "ropa",
+    "stock": 5,
+    "description": "Campera t\u00e9rmica repelente al agua.",
+    "image": "https://picsum.photos/seed/campera/400/300"
+  },
+  {
+    "title": "Reloj Deportivo",
+    "price": 15000,
+    "category": "electronica",
+    "stock": 7,
+    "description": "Reloj con GPS y puls\u00f3metro.",
+    "image": "https://picsum.photos/seed/reloj/400/300"
+  },
+  {
+    "title": "Pantal\u00f3n Jeans",
+    "price": 7200,
+    "category": "ropa",
+    "stock": 15,
+    "description": "Jeans slim fit confort.",
+    "image": "https://picsum.photos/seed/jeans/400/300"
+  },
+  {
+    "title": "Teclado Mec\u00e1nico",
+    "price": 13500,
+    "category": "electronica",
+    "stock": 6,
+    "description": "Switches azules, RGB.",
+    "image": "https://picsum.photos/seed/teclado/400/300"
+  },
+  {
+    "title": "Silla Gamer",
+    "price": 27000,
+    "category": "muebles",
+    "stock": 4,
+    "description": "Ergon\u00f3mica, con reclinado.",
+    "image": "https://picsum.photos/seed/silla/400/300"
+  },
+  {
+    "title": "Mouse Inal\u00e1mbrico",
+    "price": 4500,
+    "category": "electronica",
+    "stock": 20,
+    "description": "Ergon\u00f3mico, 16000 DPI.",
+    "image": "https://picsum.photos/seed/mouse/400/300"
+  },
+  {
+    "title": "Cintur\u00f3n Cuero",
+    "price": 3200,
+    "category": "accesorios",
+    "stock": 30,
+    "description": "Cintur\u00f3n cl\u00e1sico de cuero.",
+    "image": "https://picsum.photos/seed/cinturon/400/300"
+  }
+]
